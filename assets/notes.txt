@@ -1,4 +1,6 @@
 Introduction
  Section Suggestion de projets
  Section Projection 3d vers 2d
- A venir : programmationde jeux en 3d 
+ A venir : programmationde jeux en 3d
+
+ idee nouvelle : utilisation d une manette console au les fleche du clavier

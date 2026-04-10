@@ -4,3 +4,5 @@ body {
 	    font-size:16px;
 	      background-color:lightgreen;
       }
+
+      p:hover{ color: red; }
