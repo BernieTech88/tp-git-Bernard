@@ -1,0 +1,6 @@
+/*taille du texte et la couleur de fond*/
+body {
+	  font-family: Arial, sans-serif;
+	    font-size:16px;
+	      background-color:lightgreen;
+      }
